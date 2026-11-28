@@ -218,5 +218,18 @@
     "no_category_count": 6,
     "failed": [],
     "unresolved": []
+  },
+  {
+    "run_type": "scheduled",
+    "generated_at": "2026-11-28T02:59:20.161265+00:00",
+    "total": 6,
+    "strongest_buy": [],
+    "strong_buy": [
+      "AAPL"
+    ],
+    "buy": [],
+    "no_category_count": 5,
+    "failed": [],
+    "unresolved": []
   }
 ]
