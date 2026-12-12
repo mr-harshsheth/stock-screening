@@ -242,5 +242,16 @@
     "no_category_count": 6,
     "failed": [],
     "unresolved": []
+  },
+  {
+    "run_type": "scheduled",
+    "generated_at": "2026-12-12T10:48:27.529256+00:00",
+    "total": 6,
+    "strongest_buy": [],
+    "strong_buy": [],
+    "buy": [],
+    "no_category_count": 6,
+    "failed": [],
+    "unresolved": []
   }
 ]
